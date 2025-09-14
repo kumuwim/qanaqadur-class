@@ -1,0 +1,282 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+ul{
+list-style: none;
+display: flex;
+gap: 40px;
+}
+
+.logo{
+    width: 159px;
+    height: 41px;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    margin: 20px 50px;
+}
+
+.tiniq{
+    opacity: 50%;
+}
+
+.class1{
+display: flex;
+width: 440px;
+height: 293px;
+flex-direction: column;
+}
+
+.p{
+    opacity: 50%;
+    font-family: Mulish;
+font-weight: 300px;
+font-size: 19px;
+leading-trim: NONE;
+line-height: 32px;
+letter-spacing: 0%;
+}
+
+.h1{
+    width: 421px;
+    height: 98px;
+font-family: Mulish;
+font-weight: 700px;
+font-size: 45px;
+leading-trim: NONE;
+line-height: 56px;
+letter-spacing: 0%;
+margin: 26px 0px 26px 0px;
+}
+
+.button{
+    width: 197px;
+    height: 49px;
+    border-radius: 55px;
+    margin: 35px 1px 1px 1px ;
+    color: #458FF6;
+    border:2px solid #458FF6;
+}
+
+
+.class2{
+    width: 1180px;
+    height: 466px;
+    display: flex;
+    gap: 131px;
+    margin: 91px auto;
+}
+
+
+.button:hover{
+    background-color: #458FF6;
+    color: white;
+}
+
+.text{
+    color: #7D7987;
+    font-family: Mulish;
+    font-weight: 300px;
+    font-size: 18px;
+    leading-trim: NONE;
+    line-height: 30px;
+    letter-spacing: 0%;
+    text-align: center;
+    width: 952px;
+    height: 61px;
+    margin: auto;
+}
+
+.h2{
+    text-align: center;
+}
+
+.rasm{
+    color: black;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.yozuvcha{
+    color: #7D7987;
+    font-family: Mulish;
+font-weight: 300px;
+font-size: 20px;
+leading-trim: NONE;
+line-height: 28px;
+letter-spacing: 0%;
+}
+
+.rasm{
+    background-color: #E7E7E7;
+    width: 380px;
+    height: 380px;
+    border-radius: 20px;
+    padding: 39px;
+}
+
+.Frame{
+width: 97px;
+height: 94px;
+}
+
+.rasmla{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    margin: 36px;
+}
+
+.rasm:hover{
+    background-color: #458FF6;
+    color: white;
+}
+
+.orta{
+   margin: auto;
+   display: flex;
+   padding: 18px 58px;
+   width: 200px;
+   height: 56px;
+   border-radius: 55px;
+   border:2px solid #458FF6;
+   color: #458FF6;
+}
+
+.info{
+font-family: Mulish;
+font-weight: 700px;
+font-style: Bold;
+font-size: 48px;
+leading-trim: NONE;
+line-height: 56px;
+letter-spacing: 0%;
+text-align: center;
+margin: 75px;
+}
+
+.trafalgar{
+width: 628px;
+height: 469px;
+}
+
+.healthcare h2{
+font-family: Mulish;
+font-weight: 700px;
+font-size: 36px;
+leading-trim: NONE;
+line-height: 56px;
+letter-spacing: 0%;
+}
+
+.healthcare p{
+font-family: Mulish;
+font-weight: 300px;
+font-size: 18px;
+leading-trim: NONE;
+line-height: 30px;
+letter-spacing: 0%;
+color: #7D7987;
+width: 434px;
+height: 121px;
+margin: 80px 0 20px 0;
+}
+
+.healthcare button{
+   border-radius: 55px;
+   border:2px solid #458FF6;
+   color: #458FF6;
+   width: 201px;
+   height: 56px;
+   border-radius: 55px;
+   border-width: 1.4px;
+
+}
+
+.class4{
+    display: flex;
+    border-radius: 55px;
+    gap: 117px;
+    margin: 150px;
+}
+
+.healthcare{
+    width: 435px;
+height: 396px;
+border-radius: 55px;
+ 
+}
+
+.rasmcha{
+    width: 300px;
+  background: #E5E9F666;
+  border-radius: 15px;
+  padding: 15px;
+  text-align: left;
+}
+
+.rasmcha img{
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 15px;
+  margin: 0;
+}
+
+.class5{
+    padding: 0px;
+}
+
+.class5 h2{
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 28px;
+}
+
+.rasmchala{
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.rasmcha h1{
+    font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.rasmcha p {
+  font-size: 14px;
+  color: #7D7987;
+  margin-bottom: 10px;
+  padding: ;
+}
+
+.rasmcha h6 {
+  color: #458FF6;
+  cursor: pointer;
+}
+
+.rasmcha h6 img{
+width: 14px;
+height: 9px;
+}
+
+footer{
+    background: linear-gradient(183.41deg, #67C3F3 -8.57%, #5A98F2 82.96%);
+    color: white;
+    display: flex;
+    margin-top: 100px;
+    height: 232px;
+    justify-content: space-evenly;
+    padding: 50px;
+}
+
+.brbalo p{
+    margin-top: 15px;
+}
